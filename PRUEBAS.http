@@ -1,0 +1,20 @@
+### Crear instructor
+POST http://localhost:8080/api/instructores
+Content-Type: application/json
+
+{"nombres":"Max","apellidos":"Quispe","email":"max@demo.com","telefono":"916093037","especialidad":"Educación Física","activo":true}
+
+### Crear alumno
+POST http://localhost:8080/api/alumnos
+Content-Type: application/json
+
+{"nombres":"Juan","apellidos":"Pérez","email":"juan@demo.com","grado":"1ro","seccion":"C","activo":true}
+
+### Crear taller
+POST http://localhost:8080/api/talleres
+Content-Type: application/json
+
+{"nombre":"Minifútbol","descripcion":"Taller deportivo","fechaInicio":"2026-06-08","fechaFin":"2026-07-08","instructorId":1,"alumnoId":1,"activo":true}
+
+### Ver taller compuesto
+GET http://localhost:8080/api/talleres/1/detalle

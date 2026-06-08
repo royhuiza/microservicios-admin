@@ -1,0 +1,7 @@
+# Project exclude paths
+/ms-admin-api-gateway/target/
+/ms-admin-config-server/target/
+/ms-admin-registry-server/target/
+/ms-gestion-alumno/target/
+/ms-gestion-instructor/target/
+/ms-gestion-taller/target/
